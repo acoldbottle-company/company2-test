@@ -1,0 +1,32 @@
+package problem1;
+
+import java.util.List;
+import java.util.stream.Collectors;
+
+public class TaskUtils {
+
+    public static class Task {
+        String title;
+        boolean done;
+
+        public Task(String title, boolean done) {
+            this.title = title;
+            this.done = done;
+        }
+    }
+
+    /**
+     * TODO
+     *
+     * 모든 task의 title만 추출해서 반환하세요.
+     *
+     * 예
+     * [ {title:"A"}, {title:"B"} ]
+     * -> ["A","B"]
+     */
+    public List<String> extractTitles(List<Task> tasks) {
+
+        return List.of();
+    }
+
+}
