@@ -6,8 +6,8 @@ import java.util.stream.Collectors;
 public class TaskUtils {
 
     public static class Task {
-        String title;
-        boolean done;
+        private String title;
+        private boolean done;
 
         public Task(String title, boolean done) {
             this.title = title;

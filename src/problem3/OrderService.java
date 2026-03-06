@@ -5,8 +5,8 @@ import java.util.List;
 public class OrderService {
 
     public static class Order {
-        String id;
-        int price;
+        private String id;
+        private int price;
 
         public Order(String id, int price) {
             this.id = id;
