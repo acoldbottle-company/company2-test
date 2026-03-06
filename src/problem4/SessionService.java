@@ -1,17 +1,27 @@
 package problem4;
 
+import java.util.Arrays;
 import java.util.List;
 
 public class SessionService {
 
     public static class Session {
-        int start;
-        int end;
+        private int start;
+        private int end;
 
         public Session(int start, int end) {
             this.start = start;
             this.end = end;
         }
+
+        private int getStart() {
+            return start;
+        }
+
+        private int getEnd() {
+            return end;
+        }
+
     }
 
     /**
@@ -29,6 +39,15 @@ public class SessionService {
      */
     public int maxConcurrentUsers(List<Session> sessions) {
 
-        return 0;
+        int[] arr = new int[25];
+        for (Session s : sessions) {
+            for (int i = s.getStart(); i < s.getEnd(); i++) {
+                arr[i]++;
+            }
+        }
+
+        Arrays.sort(arr);
+
+        return arr[24];
     }
 }
