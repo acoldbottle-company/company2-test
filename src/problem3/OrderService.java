@@ -1,5 +1,6 @@
 package problem3;
 
+import java.util.Comparator;
 import java.util.List;
 
 public class OrderService {
@@ -12,7 +13,16 @@ public class OrderService {
             this.id = id;
             this.price = price;
         }
+
+        private String getId() {
+            return id;
+        }
+
+        private int getPrice() {
+            return price;
+        }
     }
+
 
     /**
      * TODO
@@ -24,6 +34,11 @@ public class OrderService {
      */
     public List<Order> sortOrders(List<Order> orders) {
 
-        return null;
+        orders.sort(
+                Comparator.comparing(Order::getPrice).reversed()
+                        .thenComparing(Order::getId)
+        );
+
+        return orders;
     }
 }
