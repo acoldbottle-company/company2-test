@@ -13,6 +13,10 @@ public class TaskUtils {
             this.title = title;
             this.done = done;
         }
+
+        private String getTitle() {
+            return title;
+        }
     }
 
     /**
@@ -25,8 +29,7 @@ public class TaskUtils {
      * -> ["A","B"]
      */
     public List<String> extractTitles(List<Task> tasks) {
-
-        return List.of();
+        return tasks.stream().map(Task::getTitle).toList();
     }
 
 }
